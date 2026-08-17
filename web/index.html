@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroFlash - Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1 class="title">Neuro<span>Flash</span></h1>
+    <p id="status-text">Select Mode & Press 'Start Game'</p>
+
+    <!-- Mode Select Buttons -->
+    <div class="mode-container">
+        <button class="mode-btn" data-mode="easy">Easy</button>
+        <button class="mode-btn active" data-mode="medium">Medium</button>
+        <button class="mode-btn" data-mode="hard">Hard</button>
+    </div>
+
+    <!-- Score & High Score Display -->
+    <div class="score-board">
+        Score: <span id="score">0</span> | High Score: <span id="high-score">0</span>
+    </div>
+
+    <div class="pad-container">
+        <button class="pad green" data-color="0"></button>
+        <button class="pad red" data-color="1"></button>
+        <button class="pad yellow" data-color="2"></button>
+        <button class="pad blue" data-color="3"></button>
+    </div>
+
+    <button id="start-btn" class="btn">Start Game</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
