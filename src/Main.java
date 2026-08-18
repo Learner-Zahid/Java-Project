@@ -30,7 +30,6 @@ public class Main {
         server.start();
     }
 
-    // API: Reset Game Sequence & Send High Score
     static class ResetHandler implements HttpHandler {
         @Override
         public void handle(HttpExchange exchange) throws IOException {
@@ -40,7 +39,6 @@ public class Main {
         }
     }
 
-    // API: Generate Next Color & Update High Score
     static class NextRoundHandler implements HttpHandler {
         @Override
         public void handle(HttpExchange exchange) throws IOException {
